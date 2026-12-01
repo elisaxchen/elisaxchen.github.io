@@ -19,15 +19,9 @@ latest_posts: false  # includes a list of the newest posts
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: false  # includes social icons at the bottom of the page
 ---
-Hello! I am a second-year PhD student in Education Policy at Harvard. I study how policy interventions in education can promote economic development and social cohesion.
+Hello! I'm a PhD student in Education Policy and Economics at Harvard University. My research identifies and evaluates policy interventions that advance economic development and social cohesion. I am particularly interested in understanding why individuals with similar human capital and skills experience different economic returns, and what this implies in the context of migration, labor markets, gender inequality, and culture.
 
-My research has two strands:
-
-1. <span class="research-strand">AI in Education in Developing Contexts:</span> Most of this work is in collaboration with the [Computational Policy Lab](https://policylab.hks.harvard.edu/#projects) at HKS. We build partnerships, develop human-centered AI tools, and evaluate their effectiveness at scale to support teacher training and student learning in developing countries.
-
-2. <span class="research-strand">Education, Prejudice Reduction, and Social Cohesion:</span> I study how schools can serve as sites for social cohesion, particularly around gender and race, and how the norms and preferences shaped by everyday interactions in schools influence people's educational and socioeconomic trajectories.
-
-I am trained as an economist, but my work is broadly interdisciplinary: I develop computational methods, including natural language processing and computer vision, to construct large-scale datasets from historical and contemporary archives. I also conduct field experiments, employ causal inference methods, and draw insights from behavioral sciences and the humanities.
+I am trained as an economist specializing in labor and development economics, but my work is broadly interdisciplinary. I develop computational methods, including natural language processing and computer vision, to construct large-scale datasets from historical and contemporary archives. I also conduct field experiments, employ causal inference methods, and draw insights from the behavioral sciences and humanities.
 
 At Harvard, I am affiliated with the [Center for International Development](https://www.hks.harvard.edu/centers/cid/about-cid/people/phd-affiliates), the [Institute for Quantitative Social Science](https://www.iq.harvard.edu/), the Embedded Development Lab at HGSE, the [Computational Policy Lab](https://policylab.hks.harvard.edu/#projects) at HKS, and the [C.A.R.E.S. Lab](https://cares.gse.harvard.edu/) at HGSE.
 
